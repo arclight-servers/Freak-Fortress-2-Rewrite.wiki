@@ -395,11 +395,7 @@ Alter
 ```
 ### Stickybomb Launcher
 ```diff
-Start with 24 ammo
-+ +25% secondary weapon damage vs bosses
-+ +25% melee weapon damage vs bosses
-+ Gain secondary ammo for every 300 total damage dealt to bosses
-- -100% max secondary ammo
+No changes
 ```
 ### Scottish Resistance
 ```diff
@@ -410,9 +406,13 @@ No changes
 + +25% primary weapon damage vs bosses
 + +20% melee weapon damage vs bosses
 ```
-### Scottish Resistance
+### Sticky Jumper
 ```diff
-No changes
+Start with 24 ammo
++ +25% secondary weapon damage vs bosses
++ +25% melee weapon damage vs bosses
++ Gain secondary ammo for every 300 total damage dealt to bosses
+- -100% max secondary ammo
 ```
 ### Splendid Screen
 ```diff
