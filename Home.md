@@ -145,8 +145,8 @@ Start with 20 ammo
 ```
 ### Beggar's Bazooka
 ```diff
-+ +33% faster firing speed
 + +25% damage vs bosses
++ +33% faster firing speed
 ```
 ### Air Strike
 ```diff
@@ -588,7 +588,7 @@ Alter
 ```
 ### Pomson 6000
 ```diff
-+ +50% damage vs bosses
++ +100% damage vs bosses
 + Damage dealt does not produce RAGE to bosses
 ```
 ### Rescue Ranger
@@ -648,12 +648,12 @@ Alter
 ### Syringe Gun
 ```diff
 + +100% damage vs bosses
-+ 5% ÜberCharge added on hit
++ +5% ÜberCharge added on hit
 ```
 ### Blutsauger
 ```diff
 + +100% damage vs bosses
-+ 5% ÜberCharge added on hit
++ +5% ÜberCharge added on hit
 ```
 ### Crusader's Crossbow
 ```diff
@@ -662,7 +662,7 @@ Alter
 ### Overdose
 ```diff
 + +100% damage vs bosses
-+ 5% ÜberCharge added on hit
++ +5% ÜberCharge added on hit
 ```
 ### Medi Gun
 ```diff
@@ -782,6 +782,7 @@ Projectile explodes on impact for 100 base damage
 ```
 ### Cleaner's Carbine
 ```diff
++ +50% damage vs bosses
 + Buff grants the user immunity to wall climb costs and limits
 ```
 ### Kukri
@@ -862,6 +863,7 @@ Fires a rocket projectile for 51 base damage
 ```diff
 + Backstabbing a boss deals 1500 damage
 + Gives 30% of cloak on hitting a boss
++ Gives a speed boost on hitting a boss
 ```
 ### Spy-cicle
 ```diff
