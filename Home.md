@@ -804,7 +804,7 @@ Projectile explodes on impact for 100 base damage
 + +33% wall climb height
 + Wall climbs up to 1 time, costing 60 health
 ```
-### Tribalman's Shiv
+### Shahanshah
 ```diff
 + +100% damage vs bosses
 + +200% increased air control while active
