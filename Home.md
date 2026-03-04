@@ -423,6 +423,7 @@ Start with 24 ammo
 ```diff
 + +25% primary weapon damage vs bosses
 + +20% melee weapon damage vs bosses
++ Gain 75% of charge on hitting a boss with a melee
 ```
 ### Quickiebomb Launcher
 ```diff
