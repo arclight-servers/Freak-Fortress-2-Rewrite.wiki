@@ -256,7 +256,7 @@ Start with 20 ammo
 ### Degreaser
 ```diff
 + +50% damage vs bosses
-- Increases airblast cooldown by +50% for airblast against a boss
+- Increases airblast cooldown by +50% for each airblast hit
 ```
 ### Phlogistinator
 ```diff
@@ -264,8 +264,8 @@ Start with 20 ammo
 ```
 ### Dragon's Fury
 ```diff
-+ +50% damage vs bosses
-- Increases airblast cooldown by +50% for airblast against a boss
++ +25% damage vs bosses
+- Increases airblast cooldown by +50% for each airblast hit
 ```
 ### Shotgun
 ```diff
@@ -610,7 +610,7 @@ No changes
 ```
 ### Short Circuit
 ```diff
-+ +300% damage vs bosses
+Projectile explodes on impact for 100 base damage
 ```
 ### Wrench
 ```diff
