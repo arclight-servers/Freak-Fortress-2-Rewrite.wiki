@@ -610,7 +610,8 @@ No changes
 ```
 ### Short Circuit
 ```diff
-Projectile explodes on impact for 100 base damage
+Projectile explodes on impact for 80 base damage
++ +100% damage vs bosses
 ```
 ### Wrench
 ```diff
@@ -715,7 +716,7 @@ Alter
 ### Huntsman
 Stock
 ```diff
-+ +23.5% damage vs bosses
++ +60% damage vs bosses
 + 100% mini-crit vs bosses
 ```
 Alter
