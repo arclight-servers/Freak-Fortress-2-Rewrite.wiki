@@ -6,8 +6,9 @@
 ```
 ### Force-A-Nature
 ```diff
++ +50% damage bonus
 + +50% damage vs bosses
-- Increases reload time by +2% for every hit against a boss
+- Increases reload time by +5% for every hit against a boss
 ```
 ### Shortstop
 ```diff
@@ -246,17 +247,17 @@ Start with 20 ammo
 ### Flamethrower
 ```diff
 + +50% damage vs bosses
-- Increases airblast cooldown by +50% for airblast against a boss
+- Increases airblast cooldown by +100% for each object hit
 ```
 ### Backburner
 ```diff
 + +50% damage vs bosses
-- Increases airblast cooldown by +50% for airblast against a boss
+- Increases airblast cooldown by +100% for each object hit
 ```
 ### Degreaser
 ```diff
 + +50% damage vs bosses
-- Increases airblast cooldown by +50% for each airblast hit
+- Increases airblast cooldown by +100% for each object hit
 ```
 ### Phlogistinator
 ```diff
@@ -265,7 +266,7 @@ Start with 20 ammo
 ### Dragon's Fury
 ```diff
 + +25% damage vs bosses
-- Increases airblast cooldown by +50% for each airblast hit
+- Increases airblast cooldown by +100% for each object hit
 ```
 ### Shotgun
 ```diff
@@ -283,7 +284,7 @@ Stock
 Alter
 ```diff
 + +220% self damage force
-+ +33% damage to self
+- +67% damage to self
 ```
 ### Reserve Shooter
 ```diff
@@ -297,8 +298,9 @@ Alter
 ```
 ### Scorch Shot
 ```diff
++ +50% damage bonus
 + +50% damage vs bosses
-- Decrease firing speed by -2.5% for every hit against a boss
+- Decrease firing speed by -20% for every hit against a boss
 ```
 ### Panic Attack
 ```diff
@@ -324,7 +326,7 @@ Alter
 ### Homewrecker
 ```diff
 + Knockbacks target on hit
-- Decrease firing speed by -25% for every hit against a boss
+- Decrease firing speed by -100% for every hit against a boss
 ```
 ### Powerjack
 ```diff
@@ -381,8 +383,9 @@ Alter
 ```
 ### Loose Cannon
 ```diff
++ +50% damage bonus
 + +25% damage vs bosses
-- Increases reload time by +2% for every hit against a boss
+- Increases reload time by +5% for every hit against a boss
 ```
 ### B.A.S.E. Jumper
 ```diff
