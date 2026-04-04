@@ -3,8 +3,8 @@
 | | Weapon | Changes |
 | - | - | - |
 ![](https://wiki.teamfortress.com/w/images/thumb/1/1b/Item_icon_Scattergun.png/150px-Item_icon_Scattergun.png) | Scattergun | <ul><li>+50% damage vs bosses</li></ul>
-![](https://wiki.teamfortress.com/w/images/thumb/e/ed/Item_icon_Force-A-Nature.png/150px-Item_icon_Force-A-Nature.png) S | Force-A-Nature (Stock) | <ul><li>+50% damage vs bosses</li><li>Decreases knockback power by x0.95 for every hit against a boss</li></ul>
-![](https://wiki.teamfortress.com/w/images/thumb/e/ed/Item_icon_Force-A-Nature.png/150px-Item_icon_Force-A-Nature.png) Æ | Force-A-Nature (Alter) | <ul><li>+50% damage vs bosses</li><li>+150% bullets per shot</li><li>Mini-crit boosted while active</li><li>-300% slower firing speed</li><li>-50% clip size</li><li>100% less accurate</li><li>100% slower reload time</li><li>Decreases knockback power by x0.8 for every hit against a boss</li></ul>
+![](https://wiki.teamfortress.com/w/images/thumb/e/ed/Item_icon_Force-A-Nature.png/150px-Item_icon_Force-A-Nature.png) S | Force-A-Nature (Stock) | <ul><li>+50% damage vs bosses</li></ul>
+![](https://wiki.teamfortress.com/w/images/thumb/e/ed/Item_icon_Force-A-Nature.png/150px-Item_icon_Force-A-Nature.png) Æ | Force-A-Nature (Alter) | <ul><li>+50% damage vs bosses</li><li>+150% bullets per shot</li><li>Mini-crit boosted while active</li><li>-300% slower firing speed</li><li>-50% clip size</li><li>100% less accurate</li><li>100% slower reload time</li></ul>
 ![](https://wiki.teamfortress.com/w/images/thumb/8/84/Item_icon_Shortstop.png/150px-Item_icon_Shortstop.png) | Shortstop | <ul><li>+50% damage vs bosses</li></ul>
 ![](https://wiki.teamfortress.com/w/images/thumb/f/f1/Item_icon_Soda_Popper.png/150px-Item_icon_Soda_Popper.png) | Soda Popper | <ul><li>+50% damage vs bosses</li></ul>
 ![](https://wiki.teamfortress.com/w/images/thumb/e/e6/Item_icon_Baby_Face%27s_Blaster.png/150px-Item_icon_Baby_Face%27s_Blaster.png) | Baby Face's Blaster | <ul><li>+50% damage vs bosses</li><li>Boost drains over time, stacking every hit</li></ul>
